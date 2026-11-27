@@ -1,14 +1,50 @@
-# 🐍 Engenharia & Robótica: Projetos Python
+# Omarchy — laboratório e ambiente
 
-Repositório centralizado para algoritmos de simulação, processamento de sinais e automação voltados para a Engenharia Elétrica e Robótica para a Saúde.
+Rascunho de README para `rubensmacielgomes/Omarchy`.
 
-## 🛠️ Ambiente de Desenvolvimento
-- **Editor:** LazyVim (Neovim)
-- **LSP:** Pyright / Basedpyright
-- **Formatter:** Black / Ruff
-- **Gerenciamento de Versão:** Git com backup via alias `salvar_code`
+> Atenção: hoje o conteúdo se sobrepõe ao repositório `Python`.
+> Defina um escopo antes de publicar este texto.
 
-## 📦 Bibliotecas Principais
-Para garantir o funcionamento dos projetos, instale as dependências base:
+## Visão geral
+
+Espaço para experimentos locais, configuração do ambiente e
+scripts de estudo feitos no Omarchy.
+
+## Conteúdo atual
+
+- `if_else.py` e `src/Projetos/`: exercícios básicos de Python.
+- `laboratorio/test_lab/`: espaço de testes com `direnv`.
+- `src/Teaching/`: exemplos de sensores biomédicos e matemática.
+- `src/Eng_Eletrica/`: cálculos e filtros de sinal.
+- `src/Eng_Eletrica/Calculo_Eletrico/`: calculadora de carga
+  residencial segundo a NBR 5410.
+
+## Como executar
+
+Requer Python 3.10 ou superior e, opcionalmente, `uv`.
+
 ```bash
-uv add numpy matplotlib scipy pandas
+uv sync
+uv run python src/Eng_Eletrica/ley_ohm.py
+uv run python src/Eng_Eletrica/filtro_sinal.py
+```
+
+Para a calculadora de carga, execute dentro da pasta do módulo:
+
+```bash
+cd src/Eng_Eletrica/Calculo_Eletrico
+python main.py
+python -m unittest test_calculo.py
+```
+
+## Pendências
+
+- `pyproject.toml` usa o nome `gemini` e descrição genérica.
+- `requires-python` diz `>=3.14`, mas o Pyright usa `3.10`.
+- O workspace aponta para `laboratorio/test_lab` com espaços extras.
+- O README do módulo `Calculo_Eletrico` está vazio.
+- Remover a duplicação com o repositório `Python`.
+
+## Licença
+
+A definir (sugestão: MIT para o código original).
