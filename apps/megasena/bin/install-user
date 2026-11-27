@@ -1,0 +1,17 @@
+#!/bin/sh
+set -eu
+
+ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+"$ROOT/bin/build"
+
+install -Dm755 "$ROOT/build/megasena" "$HOME/.local/bin/megasena"
+install -Dm644 "$ROOT/pkgbuild/megasena.desktop" \
+    "$HOME/.local/share/applications/megasena.desktop"
+install -Dm644 "$ROOT/pkgbuild/megasena.svg" \
+    "$HOME/.local/share/icons/hicolor/scalable/apps/megasena.svg"
+
+if command -v update-desktop-database >/dev/null 2>&1; then
+    update-desktop-database "$HOME/.local/share/applications"
+fi
+
+printf 'Mega-Sena instalada no launcher do usuário (Super+Space).\n'

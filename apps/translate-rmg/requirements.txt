@@ -1,0 +1,8 @@
+# O Translate RMG não usa Python nem bibliotecas de runtime em Python.
+# Este arquivo existe só para deixar claro que não há dependências via pip.
+#
+# As dependências são pacotes do sistema (Arch/Omarchy) e estão no PKGBUILD:
+#   qt6-base qt6-declarative qt6-wayland poppler-qt6
+#   xdg-desktop-portal xdg-desktop-portal-hyprland wl-clipboard xdg-utils
+#
+# Para compilar: gcc make pkgconf (e o qmake6, que vem com o Qt 6).

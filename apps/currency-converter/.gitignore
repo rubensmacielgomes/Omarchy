@@ -1,0 +1,9 @@
+# Artefatos de compilação qmake/Qt
+/build/
+*.o
+.qmake.stash
+*.user
+
+# Arquivos gerados pelo moc/rcc fora de build/
+moc_*.cpp
+qrc_*.cpp

@@ -1,0 +1,23 @@
+pkgname=megasena
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='Consults Mega-Sena results and checks your editable games'
+arch=('x86_64' 'aarch64')
+license=('MIT')
+depends=('qt6-base' 'qt6-declarative' 'qt6-wayland')
+makedepends=('gcc' 'make')
+source=()
+sha256sums=()
+
+build() {
+  cd "$startdir/.."
+  ./bin/build
+}
+
+package() {
+  cd "$startdir/.."
+  install -Dm755 build/megasena "$pkgdir/usr/bin/megasena"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+  install -Dm644 "$startdir/megasena.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/megasena.svg"
+  install -Dm644 "$startdir/megasena.desktop" "$pkgdir/usr/share/applications/megasena.desktop"
+}

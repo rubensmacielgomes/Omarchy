@@ -18,10 +18,19 @@ scripts de estudo feitos no Omarchy.
 - `src/Eng_Eletrica/`: cálculos e filtros de sinal.
 - `src/Eng_Eletrica/Calculo_Eletrico/`: calculadora de carga
   residencial segundo a NBR 5410.
+- `apps/`: aplicativos de desktop feitos para o Omarchy.
+
+## Apps
+
+- `apps/megasena`: gerador de jogos da Mega-Sena em Qt Quick.
+- `apps/currency-converter`: conversor de moedas em Qt Quick.
+- `apps/translate-rmg`: tradutor com glossário técnico, PDF e Obsidian.
+
+Cada app tem README, licença e scripts de build próprios.
 
 ## Como executar
 
-Requer Python 3.10 ou superior e, opcionalmente, `uv`.
+Requer Python 3.14 ou superior e, opcionalmente, `uv`.
 
 ```bash
 uv sync

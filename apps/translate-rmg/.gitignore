@@ -1,0 +1,11 @@
+/build/
+/pkgbuild/pkg/
+/pkgbuild/src/
+*.pkg.tar.*
+.idea/
+.vscode/
+*.o
+.qmake.stash
+*.user
+moc_*.cpp
+qrc_*.cpp

@@ -1,0 +1,26 @@
+#!/bin/sh
+set -eu
+
+# Instala só para o usuário atual: binário em ~/.local/bin, ícone e atalho no
+# menu de aplicativos, sem sudo. Para instalar no sistema inteiro, use
+# ./bin/install (makepkg).
+ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+
+"$ROOT/bin/build"
+
+# Grava ao lado e move por cima: substituir o binário em execução com o app
+# aberto falharia com "text file busy".
+install -Dm755 "$ROOT/build/translate-rmg" "$HOME/.local/bin/.translate-rmg.new"
+mv -f "$HOME/.local/bin/.translate-rmg.new" "$HOME/.local/bin/translate-rmg"
+install -Dm644 "$ROOT/pkgbuild/translate-rmg.svg" \
+    "$HOME/.local/share/icons/hicolor/scalable/apps/translate-rmg.svg"
+install -Dm644 "$ROOT/pkgbuild/translate-rmg.desktop" \
+    "$HOME/.local/share/applications/translate-rmg.desktop"
+
+if command -v update-desktop-database >/dev/null 2>&1; then
+    update-desktop-database "$HOME/.local/share/applications" >/dev/null 2>&1 || true
+fi
+
+echo "Instalado em $HOME/.local/bin/translate-rmg"
+echo "Atalho criado em $HOME/.local/share/applications/translate-rmg.desktop"
+echo "Abra pelo menu de aplicativos ou rode: translate-rmg"

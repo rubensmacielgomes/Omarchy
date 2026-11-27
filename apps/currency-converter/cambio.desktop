@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Currency Converter
+GenericName=Currency Converter
+Comment=Convert amounts between currencies using public exchange rates
+Exec=cambio
+Icon=cambio
+Terminal=false
+Categories=Office;Finance;
+Keywords=currency;convert;exchange;rates;money;
+StartupNotify=true

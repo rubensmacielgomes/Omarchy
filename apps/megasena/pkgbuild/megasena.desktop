@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Mega-Sena
+Name[pt_BR]=Mega-Sena
+Comment=Consults Mega-Sena results and checks your games
+Comment[pt_BR]=Consulta o resultado da Mega-Sena e confere seus jogos
+Keywords=Mega-Sena;Lottery;Results;
+Keywords[pt_BR]=Mega-Sena;Loteria;Resultado;
+Exec=megasena
+Icon=megasena
+Terminal=false
+Categories=Utility;
+StartupWMClass=megasena

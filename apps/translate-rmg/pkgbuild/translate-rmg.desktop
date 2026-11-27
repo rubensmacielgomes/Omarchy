@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Translate RMG
+Name[en]=Translate RMG
+Comment=Tradutor técnico com glossário e exportação para o Obsidian
+Comment[en]=Technical translator with glossary and Obsidian export
+Exec=translate-rmg
+Icon=translate-rmg
+Terminal=false
+Categories=Education;
+Keywords=tradutor;tradução;translation;estudo;engenharia;PDF;Obsidian;
+StartupWMClass=translate-rmg

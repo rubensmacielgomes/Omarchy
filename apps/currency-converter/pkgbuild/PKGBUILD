@@ -1,0 +1,25 @@
+# Maintainer: Rubens Gomes <rubensmgomes@example.com>
+pkgname=cambio
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Simple currency converter using public exchange rates"
+arch=('x86_64')
+url="https://github.com/omacom-io/omarchy"
+license=('MIT')
+depends=('qt6-base' 'qt6-declarative' 'qt6-svg')
+makedepends=('qt6-base' 'make' 'gcc')
+source=("$pkgname-$pkgver.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+    cd "$srcdir/$pkgname-$pkgver"
+    qmake6 cambio.pro
+    make -j"$(nproc)"
+}
+
+package() {
+    cd "$srcdir/$pkgname-$pkgver"
+    install -Dm755 "build/cambio" "$pkgdir/usr/bin/cambio"
+    install -Dm644 "cambio.desktop" "$pkgdir/usr/share/applications/cambio.desktop"
+    install -Dm644 "cambio.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/cambio.svg"
+}
