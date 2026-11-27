@@ -2,8 +2,8 @@
 
 Rascunho de README para `rubensmacielgomes/Omarchy`.
 
-> Atenção: hoje o conteúdo se sobrepõe ao repositório `Python`.
-> Defina um escopo antes de publicar este texto.
+> **Escopo:** experimentos, ambiente e configurações. Para cálculos
+> elétricos estruturados, veja o repositório `Python`.
 
 ## Visão geral
 
