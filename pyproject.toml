@@ -1,7 +1,7 @@
 [project]
-name = "gemini"
+name = "omarchy-lab"
 version = "0.1.0"
-description = "Add your description here"
+description = "Laboratório de experimentos em Python no Omarchy."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = ["numpy>=2.4.3"]
@@ -10,11 +10,11 @@ dependencies = ["numpy>=2.4.3"]
 dev = ["ruff", "pyright"]
 
 [tool.uv.workspace]
-members = ["laboratorio/ test_lab "]
+members = ["laboratorio/test_lab"]
 
 [tool.pyright]
 typeCheckingMode = "basic"
-pythonVersion = "3.10"     # Ajuste para a sua versão do Python
+pythonVersion = "3.14"
 
 # Regras de "Segurança Equilibrada"
 reportUnusedImport = "warning"
